@@ -9,6 +9,7 @@
 ---
 
 ## Overview
+<img width="1242" height="2208" alt="IMG_1001" src="https://github.com/user-attachments/assets/475b0e91-6911-43f7-afef-838a0964ee26" />
 
 This repository documents a full penetration test I conducted against Zero Health a deliberately vulnerable healthcare web application built for security training. Starting from nothing but a domain name, I worked through reconnaissance, enumeration, exploitation and privilege escalation until I had root access to the server and every secret extracted from memory.
 
